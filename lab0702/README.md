@@ -5,6 +5,11 @@
 **Семестр:** 5  
 **Студент:** Герда Никита Андреевич
 
+### **Ссылка на репозиторий с проектом**
+```text
+https://github.com/Nocotov77/GerdaNA_Gitwork/tree/main/lab07_environments
+```
+
 ---
 
 ## 1. Цель работы
